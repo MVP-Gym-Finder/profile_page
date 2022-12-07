@@ -5,8 +5,8 @@
   "main": "webpack.config.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon ./server/index.js",
-    "build": "webpack -d -w",
+    "start": "node init && nodemon ./server/index.js",
+    "build": "node init && webpack -d -w",
     "createDB": "psql -U postgres -a -f database/schema.sql",
     "seed": "node database/seed.js"
   },
